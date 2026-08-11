@@ -1,4 +1,4 @@
-"# HaterKache (হাতের কাছে) 🛠️
+# HaterKache (হাতের কাছে) 🛠️
 
 An online local service marketplace platform connecting everyday customers with nearby skilled service providers across Bangladesh.
 
@@ -82,4 +82,4 @@ npm run dev
 
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to view the application."
+Open [http://localhost:3000](http://localhost:3000) with your browser to view the application.
