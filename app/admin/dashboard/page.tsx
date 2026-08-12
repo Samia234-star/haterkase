@@ -124,7 +124,7 @@ export default function AdminDashboardPage() {
                     <div className="flex flex-wrap items-center gap-3">
                         <button
                             onClick={() => setIsAddModalOpen(true)}
-                            className="bg-[#FFFFFF] border-2 sm:border-3 border-black px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl font-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] text-xs sm:text-sm hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all"
+                            className="bg-[#FFD166] border-2 sm:border-3 border-black px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl font-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] text-xs sm:text-sm hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all"
                         >
                             + Add Admin / Verifier ➕
                         </button>
