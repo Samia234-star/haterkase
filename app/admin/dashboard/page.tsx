@@ -150,7 +150,7 @@ export default function AdminDashboardPage() {
                             <div className="overflow-x-auto">
                                 <table className="w-full text-left border-collapse">
                                     <thead>
-                                        <tr className="border-b-4 border-black bg-[#70D6FF] text-black font-black uppercase text-xs">
+                                        <tr className="border-b-4 border-black bg-[#FFD166] text-black font-black uppercase text-xs">
                                             <th className="p-4">Name</th>
                                             <th className="p-4">Email</th>
                                             <th className="p-4">Phone</th>
