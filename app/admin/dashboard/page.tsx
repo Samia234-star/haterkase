@@ -319,7 +319,7 @@ export default function AdminDashboardPage() {
                                     </button>
                                     <button
                                         type="submit"
-                                        className="w-full sm:w-auto bg-[#06D6A0] border-2 border-black px-4 py-2 rounded-xl font-black text-xs uppercase shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
+                                        className="w-full sm:w-auto bg-[#FFD166] border-2 border-black px-4 py-2 rounded-xl font-black text-xs uppercase shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
                                     >
                                         Create User 🚀
                                     </button>
