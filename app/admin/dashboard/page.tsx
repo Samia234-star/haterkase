@@ -128,7 +128,7 @@ export default function AdminDashboardPage() {
                         >
                             + Add Admin / Verifier ➕
                         </button>
-                        <div className="bg-[#FFD166] border-2 sm:border-3 border-black px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl font-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] text-xs sm:text-sm">
+                        <div className="bg-[#FFAA66] border-2 sm:border-3 border-black px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl font-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] text-xs sm:text-sm">
                             Platform Users: {users.length}
                         </div>
                     </div>
